@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bWGH9OpvsES9hNmYy9vs5w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 1936, 1096" Guid="cccba200-e28a-4726-bcdc-086fc14cce05" ScopeSelectorArgument="&lt;wnd app='uipath.studio.project.exe' cls='HwndWrapper*' title='BPG_2768_CustomProductOrderEntry_Background' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3fd54bf244e1311fcfb14f30639c04f7.png" xmlns="">0VEdbETdnKkmsxadL-ZfHCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

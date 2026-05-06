@@ -1,0 +1,12 @@
+﻿{
+  "Name": "New application",
+  "Type": "App",
+  "Id": "alL7vXyoVkqCJjOD7eeitQ",
+  "Reference": "viYqzWk7fEebCg7epZ6lBA/alL7vXyoVkqCJjOD7eeitQ",
+  "Created": "2025-11-28T13:39:59.2905183Z",
+  "Updated": "2025-11-28T13:39:59.2905183Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

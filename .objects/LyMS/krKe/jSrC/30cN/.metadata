@@ -1,0 +1,13 @@
+﻿{
+  "Name": "data grid Grid",
+  "Type": "Element",
+  "Id": "30cNN8OQLkqLFutFX-rtCg",
+  "Reference": "viYqzWk7fEebCg7epZ6lBA/30cNN8OQLkqLFutFX-rtCg",
+  "ParentRef": "viYqzWk7fEebCg7epZ6lBA/jSrCYRTOeUe4DVgVAOVHoQ",
+  "Created": "2025-12-01T06:31:12.7215078Z",
+  "Updated": "2025-12-01T06:31:12.7215078Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

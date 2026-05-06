@@ -1,0 +1,13 @@
+﻿{
+  "Name": "BPG_2768_CustomProductO…",
+  "Type": "Element",
+  "Id": "zrtdOIskQ0iBxNqGglUSZQ",
+  "Reference": "viYqzWk7fEebCg7epZ6lBA/zrtdOIskQ0iBxNqGglUSZQ",
+  "ParentRef": "viYqzWk7fEebCg7epZ6lBA/syWhlnaGhUu4Uw1-odXo-A",
+  "Created": "2025-12-01T10:10:32.5328484Z",
+  "Updated": "2025-12-01T10:10:32.5328484Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

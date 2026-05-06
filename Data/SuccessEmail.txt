@@ -1,0 +1,13 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Hello,</p>
+<p>Bot has successfully executed the PLN & CMR Refresh process. Please find the attached screenshots for your reference and validate the output in the below SharePoint link.</br>
+<p>https://thermofisher.sharepoint.com/:f:/r/sites/BPDFinance390/Shared%20Documents/BPG%20Loading%20Bot?csf=1&web=1&e=fdcVOl </br>
+
+<p>Thanks, </br>
+RPA Bot</p>
+</body>
+</html>

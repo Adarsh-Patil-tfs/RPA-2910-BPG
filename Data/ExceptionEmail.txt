@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+<p>Hello,</p>
+<p>Bot has encountered an error while trying to identify transactions to be processed. Please find the details below.</p>
+<p>Exception Message: {{excMsg}}</br>
+<p>Thanks, </br>
+RPA Bot</p>
+</body>
+</html>

@@ -1,0 +1,20 @@
+Sub CopyRangeAsPicture_Only()
+    Dim ws As Worksheet
+    Dim rng As Range
+    Dim newSheet As Worksheet
+
+    Set ws = ActiveWorkbook.ActiveSheet
+    Set rng = ws.Range("D3:AD60")   ' <-- change range
+
+    ' Ensure Excel is visible and rendered
+    Application.ScreenUpdating = True
+    DoEvents
+    ActiveWindow.Zoom = 100
+
+    ' Copy as picture to clipboard
+    rng.CopyPicture Appearance:=xlScreen, Format:=xlBitmap
+
+    ' Test: Paste into a new sheet
+    Set newSheet = ActiveWorkbook.Sheets.Add
+    newSheet.Paste
+End Sub

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oSeN4_Xt7keiboaA64lyyw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="9, 279, 1920, 733" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='BPG (BCD) RPA Bot Fcst Template  - 10+2 2025.xlsx' cls='ExcelGrid' name='BPG (BCD) RPA Bot Fcst Template  - 10+2 2025' /&gt;" Guid="9d36d5d7-03eb-425f-9a7c-7f6791936781" ScopeSelectorArgument="&lt;wnd app='excel.exe' cls='XLMAIN' title='BPG (BCD) RPA Bot Fcst Template  - 10+2 2025.xlsx - Excel' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="86168dc358457c82eb54d72697f7f8f8.png" xmlns="">0CM38U7WgfUKyrro11_mOyA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,40 @@
+Sub CopyRangeToExcelFile(rngAddress As String, filePath As String, sheetName As String)
+    Dim wsSource As Worksheet
+    Dim rng As Range
+    Dim wbDest As Workbook
+    Dim wsDest As Worksheet
+
+    ' Source sheet is active sheet
+    Set wsSource = ActiveSheet
+    Set rng = wsSource.Range(rngAddress)
+
+    ' Copy as picture
+    rng.CopyPicture Appearance:=xlScreen, Format:=xlBitmap
+
+    ' Check if destination workbook exists
+    If Dir(filePath) <> "" Then
+        Set wbDest = Workbooks.Open(filePath)
+    Else
+        Set wbDest = Workbooks.Add
+    End If
+
+    ' Check if the sheet exists
+    On Error Resume Next
+    Set wsDest = wbDest.Sheets(sheetName)
+    On Error GoTo 0
+
+    ' If sheet doesn't exist, create it
+    If wsDest Is Nothing Then
+        Set wsDest = wbDest.Sheets.Add
+        wsDest.Name = sheetName
+    End If
+
+    ' Paste picture at A1
+    wsDest.Paste Destination:=wsDest.Range("A1")
+
+    ' Save workbook
+    wbDest.SaveAs Filename:=filePath
+    
+    ' Close destination workbook
+    wbDest.Close SaveChanges:=False
+End Sub

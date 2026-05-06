@@ -1,0 +1,14 @@
+﻿{
+  "Name": "caseID= 500WQ00001104nU…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "vnpuwAsBCEOlFPzVR7OYUg",
+  "Reference": "viYqzWk7fEebCg7epZ6lBA/vnpuwAsBCEOlFPzVR7OYUg",
+  "ParentRef": "viYqzWk7fEebCg7epZ6lBA/jPmYvggd3U2wT1B_BaDeNg",
+  "Created": "2025-11-28T13:39:59.7553987Z",
+  "Updated": "2025-11-28T13:39:59.7553987Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

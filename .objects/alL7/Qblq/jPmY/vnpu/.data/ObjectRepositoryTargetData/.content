@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bSKTKCbETUKOscsgIochdA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="13, 126, 1891, 880" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='Scintilla' title='Notepad++' /&gt;&lt;ctrl name='caseID= 500WQ00001104nUYAQ  caseID= 500WQ0000110RNSYA2  caseID= *' role='client' /&gt;" Guid="e72d6474-720b-4788-ac06-befaf9f564e6" ScopeSelectorArgument="&lt;wnd app='notepad++.exe' cls='Notepad++' title='*new 38 - Notepad++' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a9d959d46666af2c8be13557267aa4f2.png" xmlns="">05atridMIo0aAzmR5MypjFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

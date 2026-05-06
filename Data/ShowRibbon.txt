@@ -1,0 +1,11 @@
+Sub EnableAlwaysShowRibbon()
+    ' Ensure the ribbon is visible (not minimized or hidden)
+    Application.ExecuteExcel4Macro "SHOW.TOOLBAR(""Ribbon"", True)"
+    
+    ' Optional: ensure full-screen mode is OFF (if previously set)
+    Application.DisplayFullScreen = False
+
+    ' Optional: show formula bar and status bar as well
+    Application.DisplayFormulaBar = True
+    Application.DisplayStatusBar = True
+End Sub

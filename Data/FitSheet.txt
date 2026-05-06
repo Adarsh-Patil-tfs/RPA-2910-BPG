@@ -1,0 +1,20 @@
+Sub SetZoom40AndMaximize()
+    Dim ws As Worksheet
+    Set ws = ActiveSheet
+
+    ' Auto-fit all columns and rows
+    ws.Cells.EntireColumn.AutoFit
+    ws.Cells.EntireRow.AutoFit
+
+    ' Scroll view back to Column A
+    ws.Activate
+    ws.Cells(1, 1).Select
+    ActiveWindow.ScrollColumn = 1
+    ActiveWindow.ScrollRow = 1
+
+    ' Set zoom to 35%
+    ActiveWindow.Zoom = 35
+
+    ' Maximize Excel window
+    Application.WindowState = xlMaximized
+End Sub
